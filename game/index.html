@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Koiwake • A Shiba's Fishing Day</title>
+<link rel="icon" href="data:,">
+<style>
+  body {margin:0;background:#191931;overflow:hidden}
+  canvas {display:block;touch-action:none;user-select:none;cursor:pointer}
+  nav {display:none}
+  @media (max-aspect-ratio: 1/1) {
+    nav {display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px}
+    button {font:bold 16px sans-serif;color:#201d37;background:#fff4da;border:none;border-radius:12px;min-height:46px;touch-action:none;user-select:none}
+    button[data-command=action] {grid-column:1/-1;background:#ffcd55;min-height:62px;font-size:21px}
+    button:active {background:#63ebcc}
+  }
+</style>
+<canvas aria-label="Koiwake fishing game. Hold Space to cast, tap on the bite and hold to reel. L for log, B for shop."></canvas>
+<nav aria-label="Fishing controls">
+  <button data-command="left">◀ Left</button><button data-command="bait">Bait</button><button data-command="right">Right ▶</button>
+  <button data-command="action">Cast / Hook / Reel</button>
+  <button data-command="log">Log</button><button data-command="shop">Shop</button><button data-command="mute">Sound</button>
+</nav>
+<script type="module" src="src/main.js"></script>
+</html>
